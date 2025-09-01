@@ -1,0 +1,2 @@
+# Calories-Food-Advisor-End-To-End-Large-Image-Model-LIM-GENAI-App-Using-Google-Gemini-Pro_
+The Calories Food Advisor is an AI-powered application that leverages Google Gemini Pro and Large Image Models (LIMs) to provide accurate nutritional insights from food images. By simply uploading a food photo, users can instantly receive detailed calorie counts, macronutrient breakdowns (carbs, proteins, fats), portion size  and health. 
